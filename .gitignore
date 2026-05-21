@@ -1,0 +1,16 @@
+# Releases artifacts are uploaded by electron-builder directly to GitHub
+# Releases (assets), not committed to git. Keep the working tree clean.
+
+*.exe
+*.blockmap
+*.zip
+*.7z
+*.dmg
+*.pkg
+*.deb
+*.rpm
+
+# Local cruft
+.DS_Store
+Thumbs.db
+*.tmp
